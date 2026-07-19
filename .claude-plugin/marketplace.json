@@ -1,0 +1,11 @@
+{
+  "name": "corey-skills",
+  "owner": { "name": "Corey Kaylor" },
+  "plugins": [
+    {
+      "name": "compose-mp-design",
+      "source": "./",
+      "description": "Distinctive visual design guidance for Compose Multiplatform UI"
+    }
+  ]
+}
